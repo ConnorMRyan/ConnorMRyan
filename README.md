@@ -11,6 +11,7 @@ You can try most of my projects in your browser at [connorryan.dev](https://conn
 - **Sharing can pass on a skill.** In a small maze, agents went from 0% to 98% by copying one that knew the way, but only when they copied strongly.
 - **In Overcooked, it depends on the kitchen.** Where neither cook can score alone, sharing beat learning from their own experience, 59 points to 33. In an easier kitchen, their own experience won, 135 to 66.
 - **One bad agent can spoil it.** Trusting others only when copying them pays off held up best.
+- **Learning when to listen has a narrow payoff.** Agents that set their own openness to advice beat a fixed setting only when a bad agent turned up late. Otherwise, a fixed setting did as well or better.
 
 [Watch the demo](https://connorryan.dev/coffeeshop/) or [read the paper draft](https://github.com/ConnorMRyan/CoffeeShop/blob/master/COFFEESHOP.MD).
 
