@@ -9,7 +9,7 @@ You can try most of my projects in your browser at [connorryan.dev](https://conn
 [CoffeeShop](https://github.com/ConnorMRyan/CoffeeShop) is my framework for AI agents that learn from each other's experience. The first results are mixed:
 
 - **Sharing can pass on a skill.** In a small maze, agents went from 0% to 98% by copying one that knew the way, but only when they copied strongly.
-- **No benefit in Overcooked so far.** Over ten runs each, sharing and not sharing were too close to tell apart. A test of a better way to share is pending.
+- **In Overcooked, it depends on the kitchen.** Where neither cook can score alone, sharing beat learning from their own experience, 59 points to 33. In an easier kitchen, their own experience won, 135 to 66.
 - **One bad agent can spoil it.** Trusting others only when copying them pays off held up best.
 
 [Watch the demo](https://connorryan.dev/coffeeshop/) or [read the paper draft](https://github.com/ConnorMRyan/CoffeeShop/blob/master/COFFEESHOP.MD).
