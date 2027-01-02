@@ -10,7 +10,7 @@ You can try most of my projects in your browser at [connorryan.dev](https://conn
 
 - **Sharing can pass on a skill.** In a small maze, agents went from 0% to 98% by copying one that knew the way, but only when they copied strongly.
 - **In Overcooked, it depends on the kitchen.** Where neither cook can score alone, sharing beat learning from their own experience, 59 points to 33. In an easier kitchen, their own experience won, 135 to 66.
-- **In Crafter, a small survival game, sharing hurt.** Agents that shared scored 3.7, against 4.9 for agents that relearned only from their own experience and 5.1 for agents that did neither.
+- **In Crafter, a small survival game, it matters whom you copy.** Agents that copied everyone scored 3.7. Agents that copied only a peer who had earned their trust scored 5.2, against 5.0 for agents that relearned only from their own experience. That last gap is small enough to be luck.
 - **One bad agent can spoil it.** Trusting others only when copying them pays off held up best.
 - **Learning when to listen has a narrow payoff.** Agents that set their own openness to advice beat a fixed setting only when a bad agent turned up late. Otherwise, a fixed setting did as well or better.
 
